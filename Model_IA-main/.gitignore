@@ -1,0 +1,10 @@
+# Ignorar archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+
+# Ignorar archivos temporales
+*.swp
+*.log
